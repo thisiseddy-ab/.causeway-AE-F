@@ -1,3 +1,0 @@
-
-
-* xref:security:keycloak:about.adoc[Keycloak (Authenticator only)]

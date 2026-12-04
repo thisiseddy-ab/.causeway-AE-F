@@ -1,4 +1,0 @@
-
-
-* xref:core:webapp:about.adoc[Webapp]
-** xref:core:webapp:webmodules.adoc[``WebModule`` interface]

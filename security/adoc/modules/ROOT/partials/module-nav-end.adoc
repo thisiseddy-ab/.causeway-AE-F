@@ -1,3 +1,0 @@
-
-* xref:security:ROOT:usage-by-causeway-viewers.adoc[Usage by Causeway Viewers]
-

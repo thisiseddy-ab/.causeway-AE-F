@@ -1,5 +1,0 @@
-= Sample
-:Notice: my special license
-
-hi
-

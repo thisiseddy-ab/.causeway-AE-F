@@ -1,2 +1,0 @@
-
-* xref:core:runtimeservices:about.adoc[Runtime Services]
